@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 40 400 330" fill="none" width="100%" height="100%">
+  <defs>
+    <linearGradient id="symGoldTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stopColor="#FFF2A3" />
+      <stop offset="30%" stopColor="#FDE047" />
+      <stop offset="70%" stopColor="#EAB308" />
+      <stop offset="100%" stopColor="#CA8A04" />
+    </linearGradient>
+
+    <linearGradient id="symGoldBevelLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stopColor="#FFFBEB" />
+      <stop offset="25%" stopColor="#FCD34D" />
+      <stop offset="70%" stopColor="#D97706" />
+      <stop offset="100%" stopColor="#92400E" />
+    </linearGradient>
+
+    <linearGradient id="symGoldBevelDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#F59E0B" />
+      <stop offset="50%" stopColor="#B45309" />
+      <stop offset="100%" stopColor="#78350F" />
+    </linearGradient>
+
+    <linearGradient id="symGoldRidge" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stopColor="#FEF08A" />
+      <stop offset="45%" stopColor="#F59E0B" />
+      <stop offset="85%" stopColor="#D97706" />
+      <stop offset="100%" stopColor="#854D0E" />
+    </linearGradient>
+
+    <linearGradient id="symObsidianFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#2E313A" />
+      <stop offset="40%" stopColor="#1C1E24" />
+      <stop offset="80%" stopColor="#101115" />
+      <stop offset="100%" stopColor="#08080A" />
+    </linearGradient>
+
+    <linearGradient id="symObsidianEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stopColor="#4B5563" />
+      <stop offset="50%" stopColor="#374151" />
+      <stop offset="100%" stopColor="#1F2937" />
+    </linearGradient>
+
+    <linearGradient id="symGoldGlowBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stopColor="#78350F" stopOpacity="0.1" />
+      <stop offset="15%" stopColor="#D97706" />
+      <stop offset="50%" stopColor="#FEF08A" />
+      <stop offset="85%" stopColor="#D97706" />
+      <stop offset="100%" stopColor="#78350F" stopOpacity="0.1" />
+    </linearGradient>
+
+    <filter id="symSoftGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="symBarGlow" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="glow" />
+      <feMerge>
+        <feMergeNode in="glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g>
+    <!-- 3D Letter J -->
+    <path
+      d="M 98 60 L 230 60 L 230 76 L 196 76 L 196 236 C 196 298 152 336 98 336 C 54 336 24 304 24 264 C 24 232 46 212 68 212 C 88 212 100 226 100 242 C 100 262 84 276 64 276 C 76 296 102 302 122 290 C 148 274 160 240 160 210 L 160 76 L 98 76 Z"
+      fill="url(#symObsidianEdge)"
+    />
+
+    <path
+      d="M 100 63 L 227 63 L 227 74 L 193 74 L 193 234 C 193 294 150 331 98 331 C 56 331 27 301 27 263 C 27 233 48 214 68 214 C 86 214 98 226 98 241 C 98 259 83 273 66 273 C 77 292 101 298 120 286 C 145 271 157 238 157 209 L 157 74 L 100 74 Z"
+      fill="url(#symObsidianFace)"
+    />
+
+    <path
+      d="M 100 265 C 118 285 142 290 162 258 C 161 258 156 290 120 302 C 98 308 86 294 100 265 Z"
+      fill="url(#symGoldRidge)"
+      filter="url(#symSoftGlow)"
+    />
+
+    <!-- Top F Gold Beams -->
+    <polygon points="230,60 380,60 366,74 230,74" fill="url(#symGoldTop)" />
+    <polygon points="230,74 366,74 346,92 230,92" fill="url(#symGoldBevelLight)" />
+    <polygon points="366,74 380,60 362,92 346,92" fill="url(#symGoldBevelDark)" />
+
+    <polygon points="193,126 236,88 248,98 205,142" fill="url(#symGoldTop)" />
+    <polygon points="205,142 248,98 242,118 200,158" fill="url(#symGoldBevelDark)" />
+
+    <!-- Roof Gable -->
+    <polygon points="174,324 296,188 308,202 196,324" fill="url(#symGoldTop)" />
+    <polygon points="196,324 308,202 296,218 214,324" fill="url(#symGoldBevelLight)" />
+    <polygon points="296,188 438,324 416,324 296,204" fill="url(#symGoldBevelLight)" />
+    <polygon points="296,204 416,324 394,324 296,222" fill="url(#symGoldBevelDark)" />
+
+    <!-- Chimney -->
+    <polygon points="366,224 392,224 392,284 366,284" fill="url(#symObsidianFace)" />
+
+    <!-- 4-Pane Window -->
+    <g transform="translate(270, 268)">
+      <rect x="0" y="0" width="22" height="22" rx="2" fill="url(#symGoldBevelLight)" />
+      <polygon points="0,0 22,0 18,4 4,4 4,18 0,22" fill="#FEF08A" opacity="0.9" />
+      <polygon points="22,0 22,22 18,18 18,4" fill="#CA8A04" />
+      <polygon points="0,22 22,22 18,18 4,18" fill="#92400E" />
+
+      <rect x="28" y="0" width="22" height="22" rx="2" fill="url(#symGoldBevelLight)" />
+      <polygon points="28,0 50,0 46,4 32,4 32,18 28,22" fill="#FEF08A" opacity="0.9" />
+      <polygon points="50,0 50,22 46,18 46,4" fill="#CA8A04" />
+      <polygon points="28,22 50,22 46,18 32,18" fill="#92400E" />
+
+      <rect x="0" y="28" width="22" height="22" rx="2" fill="url(#symGoldBevelLight)" />
+      <polygon points="0,28 22,28 18,32 4,32 4,46 0,50" fill="#FEF08A" opacity="0.9" />
+      <polygon points="22,28 22,50 18,46 18,32" fill="#CA8A04" />
+      <polygon points="0,50 22,50 18,46 4,46" fill="#92400E" />
+
+      <rect x="28" y="28" width="22" height="22" rx="2" fill="url(#symGoldBevelLight)" />
+      <polygon points="28,28 50,28 46,32 32,32 32,46 28,50" fill="#FEF08A" opacity="0.9" />
+      <polygon points="50,28 50,50 46,46 46,32" fill="#CA8A04" />
+      <polygon points="28,50 50,50 46,46 32,46" fill="#92400E" />
+    </g>
+
+    <!-- Horizontal Gold Bar -->
+    <rect x="60" y="352" width="370" height="7" rx="3.5" fill="url(#symGoldGlowBar)" filter="url(#symBarGlow)" />
+  </g>
+</svg>
